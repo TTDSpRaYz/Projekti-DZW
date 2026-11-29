@@ -3,3 +3,77 @@
     max-width: 700px;
     margin: 100px auto;
 }
+
+fieldset {
+    width: 500px;
+    margin: 0 auto;
+    padding: 30px;
+    border-radius: 8px;
+}
+
+fieldset input {
+    margin-bottom: 20px;
+}
+
+legend {
+    font-weight: 600;
+    font-size: 32px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.text-label {
+    font-weight: 400;
+    font-size: 24px;
+    text-align: left;
+}
+
+#name, 
+#email, 
+#password, 
+#confirmPassword, 
+#phone {
+    width: 100%;
+    line-height: 2.0;
+}
+
+#lloji-vizites {
+    font-size: 24px;
+    margin-bottom: 10px;
+}
+
+.radio-label {
+    font-size: 18px;
+}
+
+.container {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 10px;
+}
+
+button[type=submit] {
+    width: 100%;
+    border-radius: 8px;
+    color: #e5dfd5;
+    background-color: #313131;
+    border: 1px solid #313131;
+    font-size: 18px;
+    line-height: 2.0;
+    margin-bottom: 20px;
+}
+
+button[type=submit]:hover {
+    background-color: #e5dfd5;
+    color: #313131;
+    border: 1px solid #313131;
+}
+
+#log-in {
+    text-align: center;
+    font-size: 20px;
+}
+
+#log-in a {
+    font-weight: 1000;
+}

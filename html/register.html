@@ -30,34 +30,40 @@
     </header>
 
     <!-- Formulari per regjistrim te llogarise -->
-    <section class="register-form">
+    <form class="register-form">
         <fieldset>
             <legend>Krijo nje llogari dhe behu pjese e familjes sone!</legend>
 
-            <label for="name">Shkruani emrin tuaj te plote:</label> <br>
+            <label for="name" class="text-label">Shkruani emrin tuaj te plote:</label> <br>
             <input type="text" id="name" placeholder="Filan Fisteku" name="emri" required> <br>
 
-            <label for="email">Shkruani e-mail-in tuaj:</label> <br>
+            <label for="email" class="text-label">Shkruani e-mail-in tuaj:</label> <br>
             <input type="email" id="email" placeholder="filani@123.com" name="email" required> <br>
 
-            <label for="password">Shkruani password-in tuaj:</label> <br>
+            <label for="password" class="text-label">Shkruani password-in tuaj:</label> <br>
             <input type="password" id="password" name="password" required> <br>
 
-            <label for="confirmPassword">Konfirmoni password-in tuaj:</label> <br>
+            <label for="confirmPassword" class="text-label">Konfirmoni password-in tuaj:</label> <br>
             <input type="password" id="confirmPassword" name="confirmPassword" required> <br>
 
-            <label for="phone">Shkruani numrin e telefonit tuaj:</label> <br>
+            <label for="phone" class="text-label">Shkruani numrin e telefonit tuaj:</label> <br>
             <input type="tel" id="phone" placeholder="+383 44 123 456" name="tel" required> <br>
 
-            <p>Lloji i vizites:</p>
-            <input type="radio" name="vizita" id="pushime" value="Pushime" checked>
-            <label for="pushime">Individ / Pushime</label>
-            <input type="radio" name="vizita" id="biznes" value="Biznes">
-            <label for="biznes">Udhetim Pune / Biznes</label> <br>
+            <p id="lloji-vizites">Lloji i vizitave:</p>
+            <div class="container">
+                <div>
+                    <input type="radio" name="vizita" id="pushime" value="Pushime" checked>
+                    <label for="pushime" class="radio-label" id="individ">Individ / Pushime</label>
+                </div>
+                <div>
+                    <input type="radio" name="vizita" id="biznes" value="Biznes">
+                    <label for="biznes" class="radio-label">Udhetim Pune / Biznes</label> 
+                </div>
+            </div>
 
             <button type="submit">Regjistrohu</button>
-            <p id="log-in">Vecse keni nje llogari? <a href="login.html" id="log-in-link">Log in</a></p>
+            <p id="log-in">Vecse keni nje llogari? <a href="login.html">Log in</a> </p>
         </fieldset>
-    </section>
+    </form>
 </body>
 </html>
