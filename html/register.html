@@ -11,6 +11,7 @@
     <title>Register</title>
 </head>
 <body>
+    <!-- Navbar -->
     <header class="site-header">
         <a href="index.html" class="logo">HOTELI</a>
         <nav class="menu">
@@ -27,5 +28,36 @@
             </ul>
         </nav>
     </header>
+
+    <!-- Formulari per regjistrim te llogarise -->
+    <section class="register-form">
+        <fieldset>
+            <legend>Krijo nje llogari dhe behu pjese e familjes sone!</legend>
+
+            <label for="name">Shkruani emrin tuaj te plote:</label> <br>
+            <input type="text" id="name" placeholder="Filan Fisteku" name="emri" required> <br>
+
+            <label for="email">Shkruani e-mail-in tuaj:</label> <br>
+            <input type="email" id="email" placeholder="filani@123.com" name="email" required> <br>
+
+            <label for="password">Shkruani password-in tuaj:</label> <br>
+            <input type="password" id="password" name="password" required> <br>
+
+            <label for="confirmPassword">Konfirmoni password-in tuaj:</label> <br>
+            <input type="password" id="confirmPassword" name="confirmPassword" required> <br>
+
+            <label for="phone">Shkruani numrin e telefonit tuaj:</label> <br>
+            <input type="tel" id="phone" placeholder="+383 44 123 456" name="tel" required> <br>
+
+            <p>Lloji i vizites:</p>
+            <input type="radio" name="vizita" id="pushime" value="Pushime" checked>
+            <label for="pushime">Individ / Pushime</label>
+            <input type="radio" name="vizita" id="biznes" value="Biznes">
+            <label for="biznes">Udhetim Pune / Biznes</label> <br>
+
+            <button type="submit">Regjistrohu</button>
+            <p id="log-in">Vecse keni nje llogari? <a href="login.html" id="log-in-link">Log in</a></p>
+        </fieldset>
+    </section>
 </body>
 </html>
