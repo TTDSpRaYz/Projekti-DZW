@@ -36,6 +36,12 @@ a {
     border-bottom: 2px solid #313131;
 }
 
+.menu a.active {
+    color: #2f241d;
+    border-bottom: 2px solid #2f241d;
+
+}
+
 .menu > ul {
     list-style: none;
     display: flex;
