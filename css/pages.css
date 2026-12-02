@@ -10,6 +10,51 @@
     margin-bottom: 1rem;
 }
 
+.orari-kutia {
+  max-width: 900px;
+  margin: 0 auto;
+  margin-top: 30px;
+  margin-bottom: 30px;
+  padding: 45px 50px;
+  background-color: #f6f1ea;
+  border: 1px solid #2f241d;
+  border-radius: 16px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  row-gap: 35px;
+}
+
+.orari-blloku {
+  width: 45%;
+}
+
+.orari-vecori {
+  width: 100%;
+  padding-top: 25px;
+  border-top: 1px solid #2f241d;
+}
+
+.orari-blloku h3 {
+  font-size: 12px;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  font-weight: normal;
+  color: #7c5e48;
+  margin-bottom: 8px;
+}
+
+.orari-kohe {
+  font-size: 24px;
+  color: #2b2623;
+  margin-bottom: 4px;
+}
+
+.orari-pershkrimi {
+  font-size: 14px;
+  color: #7c5e48;
+}
+
 .restaurant-gallery h2 {
     font-size: 2.2rem;
     margin-bottom: 1rem;
