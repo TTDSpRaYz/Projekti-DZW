@@ -1,15 +1,11 @@
-#main {
-    padding: 70px 30px;
-}
-
 #location {
+    margin: 70px 30px 20px 30px;
     text-align: center;
-    margin-bottom: 20px;
     letter-spacing: 0.2em;
     font-size: 0.8em;
 }
 
-#heading {
+.heading {
     text-align: center;
     margin: 0 auto 20px auto;
     font-size: 2.6rem;
@@ -25,7 +21,7 @@
 
 .slider-container {
     width: 100%;
-    margin: 60px 0 90px 0;
+    margin: 70px 30px 90px 30px;
     overflow: hidden;
 }
 
@@ -44,4 +40,41 @@
     max-width: 520px;   
     display: block;
     border-radius: 8px;
+}
+
+.akomodimi-container {
+    background-color: #fdfaf6;
+    padding: 60px 0;
+}
+
+.akomodimi {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+#dhoma {
+    width: 80%;
+    height: 85vh;
+    margin-top: 60px;
+    border-radius: 8px;
+    object-fit: cover;
+}
+
+#rezervo {
+    align-self: flex-start;   
+    margin-left: 10%;
+    margin-top: 20px;
+    padding: 12px 26px;
+    background-color: #313131;
+    color: #fdfaf6;
+    border: 1px solid #313131;
+    border-radius: 6px;
+    font-size: 1.05rem;
+    transition: background-color 0.25s ease, color 0.25s ease;
+}
+
+#rezervo:hover {
+    background-color: transparent;
+    color: #313131;
 }
