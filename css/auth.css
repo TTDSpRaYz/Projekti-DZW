@@ -119,3 +119,74 @@ button[type=submit]:hover {
     font-weight: 700;
     text-decoration: underline;
 }
+
+/* Login Page */
+
+.login-bg {
+    min-height: calc(100vh - 66px);
+    padding: 60px 16px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-image: 
+        linear-gradient(rgba(20, 18, 16, 0.45), rgba(20, 18, 16, 0.45)),
+        url("../fotot/register/foto1.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.login-form {
+    width: 92%;
+    max-width: 520px;
+    margin: 0 auto;
+}
+
+#login-email,
+#login-password {
+    width: 100%;
+    padding: 10px 12px;
+    margin-bottom: 18px;
+    font-family: inherit;
+    font-size: 1rem;
+    color: #313131;
+    background-color: #faf7f2;
+    border: 1px solid #313131;
+    border-radius: 4px;
+}
+
+#login-email:focus,
+#login-password:focus {
+    outline: none;
+    background-color: #ffffff;
+    border-width: 1.5px;
+}
+
+.login-options {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 24px;
+    font-size: 0.95rem;
+}
+
+.forgot-link {
+    color: #313131;
+    text-decoration: underline;
+    font-weight: 500;
+}
+
+.forgot-link:hover {
+    opacity: 0.75;
+}
+
+#sign-up {
+    text-align: center;
+    font-size: 0.95rem;
+}
+
+#sign-up a {
+    font-weight: 700;
+    text-decoration: underline;
+}
