@@ -187,3 +187,56 @@
     background-color: transparent;
     color: #313131;
 }
+
+
+.informacion {
+    width: 92%;
+    margin: 0 auto;
+}
+
+.anesore {
+    width: 550px;
+}
+
+.container {
+    max-width: 550px;
+}
+
+.container h1 {
+    text-align: left;
+}
+
+#foto-heading {
+    text-align: right;
+}
+
+.heading-background {
+    background-color: #313131;
+    color: #f3eee7;
+    border-radius: 8px;
+    padding: 10px 16px;
+    line-height: 1.5;
+}
+
+.foto-anesore {
+    width: 100%;
+    border-radius: 8px;
+}
+
+.foto-anesore-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 80px;
+    margin-bottom: 60px;
+}
+
+.text-foto {
+    font-size: 1.2rem;
+    margin-bottom: 20px;
+}
+
+.right-align {
+    text-align: right;
+}
+
