@@ -1,3 +1,5 @@
+// FOTOT
+
 const track = document.querySelector(".slider-track");
 const originalSlides = document.querySelectorAll(".slide");
 
@@ -29,6 +31,8 @@ if (track && originalSlides.length > 0) {
     setInterval(slideNext, 3500);
 }
 
+
+// VLERESIMET
 
 const vleresimet = document.querySelectorAll(".vleresimi");
 const butonPrev = document.querySelector(".vleresimet-controls .prev");
