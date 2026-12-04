@@ -125,3 +125,65 @@
     padding: 60px 0;
 }
 
+.vleresimet {
+    width: 92%;
+    min-height: 250px;
+    margin: 20px auto 0 auto;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.vleresimi {
+    position: absolute;
+    width: 40%;
+    max-width: 650px;
+    padding: 30px 35px;
+    border: 1px solid #313131;
+    border-radius: 8px;
+    text-align: left;
+    line-height: 1.7;
+    opacity: 0;
+    pointer-events: none;
+    transform: translateX(40px);
+    transition: opacity 0.6s ease, transform 0.6s ease;
+}
+
+.vleresimi.active {
+    opacity: 1;
+    transform: translateX(0);
+    pointer-events: auto;
+}
+
+.vleresimi h3 {
+    font-size: 1.6rem;
+    margin-bottom: 8px;
+}
+
+.yje {
+    font-size: 1.5rem;
+}
+
+.vleresimet-controls {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin-top: 20px;
+}
+
+.vleresimet-controls button {
+    padding: 12px 26px;
+    background-color: #313131;
+    color: #fdfaf6;
+    border: 1px solid #313131;
+    border-radius: 6px;
+    font-size: 1.2rem;
+    transition: background-color 0.25s ease, color 0.25s ease;
+    cursor: pointer;
+}
+
+.vleresimet-controls button:hover {
+    background-color: transparent;
+    color: #313131;
+}
