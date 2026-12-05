@@ -541,3 +541,96 @@
 }
 
 
+
+
+
+
+/* AKOMODIMI */
+
+.heading {
+    text-align: center;
+    margin: 0 auto 40px auto;
+    font-size: 2.6rem;
+    font-weight: 700;
+}
+
+.info {
+    text-align: center;
+    margin: 0 auto 40px auto;
+    max-width: 680px;
+    line-height: 1.8;
+}
+
+.akomodimi {
+    margin: 70px auto 20px auto; 
+}
+
+.dhomat {
+    margin: 0 auto 40px auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    list-style-type: none;
+}
+
+.dhomat a {
+    display: inline-block;
+    padding: 10px 12px;
+    border-radius: 8px;
+    border-bottom: 2px solid transparent;
+    transition: background-color 0.25s ease, border-bottom 0.25s ease, color 0.25s ease;
+}
+
+.dhomat a:hover,
+.dhomat a.active {
+    background-color: #e5dfd5;
+    border-bottom: 2px solid #313131;
+    cursor: pointer;
+}
+
+.dhomat-container {
+    width: 92%;
+    margin: 40px auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+}
+
+.dhoma-foto {
+    width: 420px;
+    height: 620px;
+    border-radius: 8px;
+}
+
+.dhoma-info {
+    width: 420px;
+    height: 209px;
+}
+
+.dhoma-info h2 {
+    font-size: 1.5rem;
+    margin-bottom: 15px; 
+}
+
+.dhoma-info p {
+    font-size: 1.1rem;
+    margin-bottom: 30px;
+}
+
+.zbulo {
+    align-self: flex-start;   
+    padding: 10px 12px;
+    background-color: #313131;
+    color: #fdfaf6;
+    border: 1px solid #313131;
+    border-radius: 6px;
+    font-size: 1.05rem;
+    transition: background-color 0.25s ease, color 0.25s ease;
+}
+
+.zbulo:hover {
+    background-color: transparent;
+    color: #313131;
+}
