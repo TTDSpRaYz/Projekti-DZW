@@ -318,7 +318,42 @@
                     <li>E lirë</li>
                     <li>E zënë</li>
                 </ul>
-                
+
+                <fieldset class="oraret-grupi">
+                    <legend>ORARET E LIRA PËR DATËN E ZGJEDHUR</legend>
+                    <button type="button" disabled>09:00</button>
+                    <button type="button">13:00</button>
+                    <button type="button">16:30</button>
+                    <button type="button" class="ora-zgjedhur">19:30</button>
+                    <button type="button">21:00</button>
+                </fieldset>
+            </section>
+
+            <form action="#" method="post" class="forma-rezervimit">
+                <label for="emri-plote">Emri i plotë</label>
+                <input type="text" id="emri-plote" name="fullName" placeholder="Filan Fisteku" required>
+
+                <label for="numri-telefonit">Numri i telefonit</label>
+                <input type="tel" id="numri-telefonit" name="phone" placeholder="+383 44 123 456" required>
+
+                <label for="data-zgjedhur">Data e zgjedhur</label>
+                <input type="text" id="data-zgjedhur" name="selectedDate" value="05/12/2026" readonly>
+
+                <label for="ora-zgjedhur">Ora e zgjedhur</label>
+                <input type="text" id="ora-zgjedhur" name="selectedTime" value="19:30" readonly>
+
+                <label for="numri-personave">Numri i personave</label>
+                <select id="numri-personave" name="guests">
+                    <option value="1">1 Person</option>
+                    <option value="2" selected>2 Persona</option>
+                    <option value="3">3 Persona</option>
+                    <option value="4">4 Persona</option>
+                    <option value="6">6 Persona</option>
+                </select>
+
+                <button type="submit">Rezervo Tavolinën</button>
+            </form>
+        </section>
 
 
     </main>
