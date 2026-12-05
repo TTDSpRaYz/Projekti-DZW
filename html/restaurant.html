@@ -246,12 +246,14 @@
             <p>PËRJETONI SHIJEN</p>
             <h2>Rezervo një tavolinë</h2>
             <p>Zgjidhni datën në kalendar, orarin e lirë dhe plotësoni të dhënat për rezervimin e tavolinës.</p>
-
+        
             <section class="kalendari-seksioni" aria-label="Kalendari dhe oraret e lira">
+                <div class="muaji-kalendarit">
                 <button type="button" aria-label="Muaji i mëparshëm">&lt;</button>
                 <h3>Dhjetor 2026</h3>
                 <button type="button" aria-label="Muaji i ardhshëm">&gt;</button>
-        
+                </div>
+
                 <table class="kalendari-tabela">
                     <thead>
                         <tr>
@@ -314,9 +316,9 @@
                 </table>
 
                 <ul class="legjenda-kalendarit">
-                    <li>E zgjedhur</li>
-                    <li>E lirë</li>
-                    <li>E zënë</li>
+                    <li><span class="pika pika-zgjedhur"></span> E zgjedhur</li>
+                    <li><span class="pika pika-lire"></span> E lirë</li>
+                    <li><span class="pika pika-zene"></span> E zënë</li>
                 </ul>
 
                 <fieldset class="oraret-grupi">

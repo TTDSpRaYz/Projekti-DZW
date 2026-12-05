@@ -236,6 +236,231 @@
     text-align: left;
     color: #5c493b;
 }
+
+.rezervimi-tavolines {
+    width: 92%;
+    max-width: 1100px;
+    margin: 60px auto;
+    padding: 45px 50px;
+    background-color: #f6f1ea;
+    border: 1px solid #2f241d;
+    border-radius: 16px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+}
+
+.rezervimi-tavolines h2,
+.rezervimi-tavolines > p {
+    flex: 0 0 100%;
+    text-align: center;
+}
+
+.rezervimi-tavolines h2 {
+    font-size: 2.2rem;
+    color: #2f241d;
+    margin-bottom: 8px;
+}
+
+.rezervimi-tavolines > p {
+    font-size: 1rem;
+    line-height: 1.6;
+    color: #5c493b;
+    margin-bottom: 12px;
+}
+
+.kalendari-seksioni {
+    flex: 1 1 360px;
+    background-color: #ffffff;
+    border: 1px solid #e6ddd2;
+    border-radius: 12px;
+    padding: 24px;
+    box-shadow: 0 4px 12px rgba(63, 51, 42, 0.08);
+}
+
+.kalendari-seksioni h3 {
+    text-align: center;
+    font-size: 1.25rem;
+    color: #2f241d;
+    margin: 0;
+}
+
+.kalendari-seksioni button {
+    padding: 7px 12px;
+    border: 1px solid #d6cbbd;
+    border-radius: 8px;
+    background-color: #ffffff;
+    color: #2f241d;
+    font-size: 0.9rem;
+    cursor: pointer;
+}
+
+.kalendari-seksioni button:hover {
+    background-color: #efe9e1;
+}
+
+.muaji-kalendarit {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 16px;
+}
+
+.muaji-kalendarit h3 {
+    margin: 0;
+}
+
+.kalendari-tabela {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 16px;
+    text-align: center;
+}
+
+.kalendari-tabela th {
+    padding: 8px 4px;
+    font-size: 0.8rem;
+    color: #7c5e48;
+}
+
+.kalendari-tabela td {
+    padding: 4px;
+    font-size: 0.9rem;
+    color: #7c5e48;
+}
+
+.kalendari-tabela td button {
+    width: 100%;
+    padding: 8px 4px;
+    border: 1px solid #e6ddd2;
+    border-radius: 6px;
+    background-color: #f6f1ea;
+    color: #2f241d;
+}
+
+.kalendari-tabela td button.dita-zgjedhur {
+    background-color: #2f241d;
+    color: #ffffff;
+    border-color: #2f241d;
+}
+
+.kalendari-tabela td button.dita-zene {
+    background-color: #f8e2e2;
+    color: #a84444;
+    border-color: #e8bcbc;
+}
+
+.legjenda-kalendarit {
+    list-style: none;
+    display: flex;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 12px 0;
+    margin-bottom: 16px;
+    border-top: 1px solid #e6ddd2;
+    border-bottom: 1px solid #e6ddd2;
+    font-size: 0.85rem;
+    color: #5c493b;
+}
+
+.legjenda-kalendarit li {
+    display: flex;
+    align-items: center;
+}
+
+.pika {
+    display: inline-block;
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    margin-right: 6px;
+}
+
+.pika-zgjedhur {
+    background-color: #2f241d;
+}
+
+.pika-lire {
+    background-color: #e6ddd2;
+}
+
+.pika-zene {
+    background-color: #e8bcbc;
+}
+
+.oraret-grupi {
+    border: 1px solid #e6ddd2;
+    border-radius: 10px;
+    padding: 14px;
+}
+
+.oraret-grupi legend {
+    font-size: 0.8rem;
+    font-weight: bold;
+    color: #5c493b;
+    padding: 0 6px;
+}
+
+.oraret-grupi button {
+    margin: 6px 6px 0 0;
+}
+
+.oraret-grupi button.ora-zgjedhur {
+    background-color: #2f241d;
+    color: #ffffff;
+    border-color: #2f241d;
+}
+
+.forma-rezervimit {
+    flex: 1 1 360px;
+    background-color: #ffffff;
+    border: 1px solid #e6ddd2;
+    border-radius: 12px;
+    padding: 24px;
+    box-shadow: 0 4px 12px rgba(63, 51, 42, 0.08);
+}
+
+.forma-rezervimit label {
+    display: block;
+    font-size: 0.9rem;
+    color: #2f241d;
+    margin-top: 14px;
+    margin-bottom: 6px;
+}
+
+.forma-rezervimit input,
+.forma-rezervimit select {
+    width: 100%;
+    padding: 10px 12px;
+    border: 1px solid #d6cbbd;
+    border-radius: 8px;
+    font-size: 0.95rem;
+    color: #2f241d;
+    background-color: #ffffff;
+}
+
+.forma-rezervimit input:focus,
+.forma-rezervimit select:focus {
+    outline: 2px solid #7c5e48;
+}
+
+.forma-rezervimit button[type="submit"] {
+    width: 100%;
+    margin-top: 20px;
+    padding: 12px 18px;
+    border: none;
+    border-radius: 8px;
+    background-color: #2f241d;
+    color: #ffffff;
+    font-size: 1rem;
+    cursor: pointer;
+}
+
+.forma-rezervimit button[type="submit"]:hover {
+    background-color: #5c493b;
+}
+
+
 /*Spa Page*/
 
 .spa-intro {
