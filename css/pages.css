@@ -562,7 +562,7 @@
 }
 
 .akomodimi {
-    margin: 70px auto 20px auto; 
+    margin: 70px auto 70px auto; 
 }
 
 .dhomat {
@@ -633,4 +633,40 @@
 .zbulo:hover {
     background-color: transparent;
     color: #313131;
+}
+
+
+/* NDIHMA NE AKOMODIM */
+
+.ndihma {
+    margin: 70px auto 70px auto; 
+}
+
+.ndihma-dhoma {
+    width: 92%;
+    margin: 0 auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+}
+
+.ndihma-text {
+    width: 30%;
+}
+
+.ndihma-text .heading {
+    text-align: right;
+    font-size: 1.6;
+}
+
+.ndihma-text .info {
+    text-align: right;
+    font-size: 1.3rem;
+}
+
+
+.foto-ndihmese {
+    width: 30%;
+    border-radius: 8px;
 }
