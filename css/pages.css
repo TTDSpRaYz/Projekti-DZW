@@ -645,10 +645,38 @@
 .ndihma-dhoma {
     width: 92%;
     margin: 0 auto;
+    display: none;
+}
+
+.ndihma-dhoma.active {
     display: flex;
     justify-content: center;
     align-items: center;
     gap: 30px;
+}
+
+.ndihma-controls {
+    margin-top: 40px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+
+.ndihma-controls button {
+    padding: 12px 26px;
+    background-color: #313131;
+    color: #fdfaf6;
+    border: 1px solid #313131;
+    border-radius: 6px;
+    font-size: 1.2rem;
+    transition: background-color 0.25s ease, color 0.25s ease;
+    cursor: pointer;
+}
+
+.ndihma button:hover {
+    background-color: transparent;
+    color: #313131;
 }
 
 .ndihma-text {
@@ -665,8 +693,32 @@
     font-size: 1.3rem;
 }
 
-
 .foto-ndihmese {
     width: 30%;
     border-radius: 8px;
+}
+
+
+/* FAQET PER DHOMA */
+.dhomat-container {
+    width: 92%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 200px;
+}
+
+.dhomat-container .dhomat-tjera {
+    width: 30%;
+    border-radius: 8px;
+}
+
+.dhomat-info h2 {
+    font-size: 1.5rem;
+    margin-bottom: 15px; 
+}
+
+.dhomat-info p {
+    font-size: 1.1rem;
+    margin-bottom: 30px;
 }
