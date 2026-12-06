@@ -645,10 +645,38 @@
 .ndihma-dhoma {
     width: 92%;
     margin: 0 auto;
+    display: none;
+}
+
+.ndihma-dhoma.active {
     display: flex;
     justify-content: center;
     align-items: center;
     gap: 30px;
+}
+
+.ndihma-controls {
+    margin-top: 40px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+
+.ndihma-controls button {
+    padding: 12px 26px;
+    background-color: #313131;
+    color: #fdfaf6;
+    border: 1px solid #313131;
+    border-radius: 6px;
+    font-size: 1.2rem;
+    transition: background-color 0.25s ease, color 0.25s ease;
+    cursor: pointer;
+}
+
+.ndihma button:hover {
+    background-color: transparent;
+    color: #313131;
 }
 
 .ndihma-text {
@@ -664,7 +692,6 @@
     text-align: right;
     font-size: 1.3rem;
 }
-
 
 .foto-ndihmese {
     width: 30%;
