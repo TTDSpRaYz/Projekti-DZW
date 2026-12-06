@@ -697,3 +697,28 @@
     width: 30%;
     border-radius: 8px;
 }
+
+
+/* FAQET PER DHOMA */
+.dhomat-container {
+    width: 92%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 200px;
+}
+
+.dhomat-container .dhomat-tjera {
+    width: 30%;
+    border-radius: 8px;
+}
+
+.dhomat-info h2 {
+    font-size: 1.5rem;
+    margin-bottom: 15px; 
+}
+
+.dhomat-info p {
+    font-size: 1.1rem;
+    margin-bottom: 30px;
+}
