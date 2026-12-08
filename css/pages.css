@@ -482,66 +482,98 @@
     line-height: 1.6;
 }
 
-.spa-banner {
-    margin: 0 auto 80px auto;
-    width: 92%;
-    max-width: 1300px;
+.spa-intro-text p {
+  font-size: 16px;
+  line-height: 1.6;
+  color: #2b2623;
+  margin: 0;
+}
+
+.spa-intro > h2 {
+  font-size: 1.6rem;
+  margin: 0 0 18px 0;
+  color: #2b2623;
 }
 
 .spa-banner-img {
-    display: block;
-    width: 100%;
-    height: 450px;
-    object-fit: cover;
+  width: 100%;
+  max-width: 1100px;
+  height: 450px;
+  object-fit: cover;
+  border: 1px solid #2f241d;
+  border-radius: 16px;
+  display: block;
+  margin: 0 auto;
 }
 
-.spa-gallery h2 {
-    font-size: 2.2rem;
-    margin-bottom: 1rem;
-    text-align: center;
+.rreshti-pare,
+.rreshti-dyte {
+  max-width: 1440px;
+  width: 95%;
+  margin: 0 auto 80px auto;
+  padding: 25px;
+  background-color: #f6f1ea;
+  border: 1px solid #2f241d;
+  border-radius: 16px;
+  display: grid;
+  align-items: start;
 }
 
-.spa-cards {
-    width: 92%;
-    max-width: 1300px;
-    margin: 0 auto 60px auto;
-    display: flex;
-    justify-content: space-between;
-    gap: 60px;
+.rreshti-pare {
+  grid-template-columns: 0.85fr 1.25fr 1.25fr 0.85fr;
+  gap: 20px;
 }
 
-.spa-card {
-    width: 32%;
-    margin: 0;
+.rreshti-dyte {
+  grid-template-columns: 0.9fr 1.4fr 0.9fr;
+  gap: 24px;
 }
 
-.spa-card img {
-    display: block;
-    width: 100%;
-    height: 450px;
-    object-fit: cover;
+.teksti-majtas h2,
+.teksti-djathtas h2,
+.teksti-poshte-majtas h2,
+.teksti-poshte-djathtas h2 {
+  font-size: 12px;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  font-weight: normal;
+  color: #7c5e48;
+  margin: 0 0 10px 0;
 }
 
-.spa-card figcaption {
-    margin-top: 12px;
-    text-align: left;
+.teksti-majtas p,
+.teksti-djathtas p,
+.teksti-poshte-majtas p,
+.teksti-poshte-djathtas p {
+  font-size: 15px;
+  line-height: 1.6;
+  color: #2b2623;
+  margin: 0 0 12px 0;
 }
 
-.spa-card figcaption h3 {
-    font-size: 0.85rem;
-    text-transform: uppercase;
-    letter-spacing: 0.12em;
-    margin: 0 0 8px 0;
+.foto-pishina,
+.foto-sauna,
+.foto-trajtime {
+  margin: 0;
 }
 
-.spa-card figcaption p {
-    font-size: 0.9rem;
-    line-height: 1.5;
-    margin: 0;
+.foto-pishina img,
+.foto-sauna img,
+.foto-trajtime img {
+  width: 100%;
+  height: 380px;
+  object-fit: cover;
+  border: 1px solid #2f241d;
+  border-radius: 12px;
+  display: block;
 }
 
-
-
+figcaption {
+  margin-top: 8px;
+  font-size: 14px;
+  color: #7c5e48;
+  text-align: center;
+}
 
 
 
