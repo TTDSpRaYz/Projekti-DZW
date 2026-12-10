@@ -51,7 +51,7 @@
                         Hapësira të bollshme me sallon të veçantë ndenjeje, mobilim prej druri natyral dhe pamje panoramike nga qendra e Prishtinës. 
                         Ideale për qëndrime të gjata dhe privatësi maksimale.
                     </p>
-                    <a href="suita.html" class="zbulo">Zbulo më shumë</a>
+                    <a href="#rezervimi" class="rezervo-dhome">Rezervo një qëndrim</a>
                 </div>
                 <div class="dhoma-info">
                     <h2>Dhomat e veçanta</h2>
@@ -59,7 +59,7 @@
                         Të kuruara me vepra origjinale arti, ndriçim të ngrohtë dhe detaje arkitekturore që ndërthurin klasikën me modernen.
                         Janë dhoma të cilat janë të dizajnuara në atë mënyrë që të shërbejnë për një qëllim të caktuar por jo vetëm.
                     </p>
-                    <a href="dhoma-vecant.html" class="zbulo">Zbulo më shumë</a>
+                    <a href="#rezervimi" class="rezervo-dhome">Rezervo një qëndrim</a>
                 </div>
                 <div class="dhoma-info">
                     <h2>Dhomat</h2>
@@ -67,14 +67,14 @@
                         Një strehë e qetë dhe elegante në zemër të kryeqytetit, e pajisur me shtrat king-size, tekstile të buta natyrale dhe çdo komoditet 
                         të nevojshëm për pushim ose udhëtime pune.
                     </p>
-                    <a href="dhoma.html" class="zbulo">Zbulo më shumë</a>
+                    <a href="#rezervimi" class="rezervo-dhome">Rezervo një qëndrim</a>
                 </div>
             </div>
         </section>
 
         <!-- NDIHMA PER PERZGJEDHJEN E DHOMES -->
         <section class="ndihma">
-            <h1 class="heading">NUK E DI SE CILËN DHOMË TË ZGJEDHËSH?</h1>
+            <h2 class="heading">NUK E DI SE CILËN DHOMË TË ZGJEDHËSH?</h2>
             <div class="ndihma-dhoma active">
                 <div class="ndihma-text">
                     <h2 class="heading">Suita</h2>
@@ -114,6 +114,122 @@
                 <button class="prev-ndihma">&lt;</button>
                 <button class="next-ndihma">&gt;</button>
             </div>
+        </section>
+
+        <!-- REZERVIMI -->
+        <section class="rezervimi-tavolines" id="rezervimi">
+            <div class="titulli-rezervimit">
+            <p>PËRJETONI QETËSINË E VËRTETË</p>
+            <h2>REZERVONI QËNDRIMIN TUAJ</h2>
+            <p>Zgjidhni datën e mbërritjes në kalendar dhe plotësoni detajet e dhomës së dëshiruar.</p>
+            </div>
+        
+            <section class="kalendari-seksioni" aria-label="Kalendari dhe oraret e lira">
+                <div class="muaji-kalendarit">
+                <button type="button" aria-label="Muaji i mëparshëm">&lt;</button>
+                <h3>Dhjetor 2026</h3>
+                <button type="button" aria-label="Muaji i ardhshëm">&gt;</button>
+                </div>
+
+                <table class="kalendari-tabela">
+                    <thead>
+                        <tr>
+                            <th scope="col">HËN</th>
+                            <th scope="col">MAR</th>
+                            <th scope="col">MËR</th>
+                            <th scope="col">ENJ</th>
+                            <th scope="col">PRE</th>
+                            <th scope="col">SHT</th>
+                            <th scope="col">DIE</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td></td>
+                            <td><button type="button">1</button></td>
+                            <td><button type="button">2</button></td>
+                            <td><button type="button">3</button></td>
+                            <td><button type="button">4</button></td>
+                            <td><button type="button" class="dita-zgjedhur">5</button></td>
+                            <td><button type="button">6</button></td>
+                        </tr>
+                        <tr>
+                            <td><button type="button">7</button></td>
+                            <td><button type="button" class="dita-zene">8</button></td>
+                            <td><button type="button">9</button></td>
+                            <td><button type="button">10</button></td>
+                            <td><button type="button">11</button></td>
+                            <td><button type="button">12</button></td>
+                            <td><button type="button">13</button></td>
+                        </tr>
+                        <tr>
+                            <td><button type="button">14</button></td>
+                            <td><button type="button">15</button></td>
+                            <td><button type="button" class="dita-zene">16</button></td>
+                            <td><button type="button">17</button></td>
+                            <td><button type="button">18</button></td>
+                            <td><button type="button">19</button></td>
+                            <td><button type="button">20</button></td>
+                        </tr>
+                        <tr>
+                            <td><button type="button">21</button></td>
+                            <td><button type="button">22</button></td>
+                            <td><button type="button">23</button></td>
+                            <td><button type="button" class="dita-zene">24</button></td>
+                            <td><button type="button">25</button></td>
+                            <td><button type="button">26</button></td>
+                            <td><button type="button">27</button></td>
+                        </tr>
+                        <tr>
+                            <td><button type="button">28</button></td>
+                            <td><button type="button">29</button></td>
+                            <td><button type="button">30</button></td>
+                            <td><button type="button">31</button></td>
+                            <td><button type="button"></button></td>
+                            <td><button type="button"></button></td>
+                            <td><button type="button"></button></td>
+                        </tr>   
+                    </tbody>
+                </table>
+
+                <ul class="legjenda-kalendarit">
+                    <li><span class="pika pika-zgjedhur"></span> E zgjedhur</li>
+                    <li><span class="pika pika-lire"></span> Të lira</li>
+                    <li><span class="pika pika-zene"></span> Të zëna</li>
+                </ul>
+                <fieldset class="oraret-grupi">
+                    <legend>ORARI:</legend>
+                    <div class="orari-container">
+                        <p>CHECK-IN: 14:00</p>
+                        <p>CHECK-OUT: 11:00</p>
+                    </div>
+                </fieldset>
+            </section>
+
+            <form action="#" method="post" class="forma-rezervimit">
+                <label for="emri-plote">Emri i plotë</label>
+                <input type="text" id="emri-plote" name="fullName" placeholder="Filan Fisteku" required>
+
+                <label for="numri-telefonit">Numri i telefonit</label>
+                <input type="tel" id="numri-telefonit" name="phone" placeholder="+383 44 123 456" required>
+
+                <label for="data-zgjedhur">Data e zgjedhur</label>
+                <input type="text" id="data-zgjedhur" name="selectedDate" value="05/12/2026" readonly>
+
+                <label for="ora-zgjedhur">Ora e zgjedhur</label>
+                <input type="text" id="ora-zgjedhur" name="selectedTime" value="19:30" readonly>
+
+                <label for="numri-personave">Numri i personave</label>
+                <select id="numri-personave" name="guests">
+                    <option value="1">1 Person</option>
+                    <option value="2" selected>2 Persona</option>
+                    <option value="3">3 Persona</option>
+                    <option value="4">4 Persona</option>
+                    <option value="6">6 Persona</option>
+                </select>
+
+                <button type="submit">Rezervo Tavolinën</button>
+            </form>
         </section>
     </main>
 
