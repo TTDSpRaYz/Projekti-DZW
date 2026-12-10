@@ -190,3 +190,17 @@ button[type=submit]:hover {
     font-weight: 700;
     text-decoration: underline;
 }
+
+.gabim {
+    display: block;
+    color: #c62828;
+    font-size: 0.85rem;
+    margin-bottom: 14px;
+}
+
+#sukses {
+    color: #2e7d32;
+    font-weight: 600;
+    text-align: center;
+    margin-top: 12px;
+}

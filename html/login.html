@@ -30,15 +30,17 @@
     </header>
 
 <main class="login-bg">
-    <form class="login-form" action="#" method="post">
+    <form id="login-forma" class="login-form" novalidate>
         <fieldset>
             <legend>Kyçu dhe vazhdo përvojën tënde!</legend>
 
             <label for="login-email" class="text-label">Shkruani e-mail-in tuaj:</label>
-            <input type="email" id="login-email" placeholder="filani@123.com" name="email" required>
+            <input type="email" id="login-email" placeholder="filani@123.com" name="email">
+            <small class="gabim" id="gabim-email"></small>
 
             <label for="login-password" class="text-label">Shkruani password-in tuaj:</label>
-            <input type="password" id="login-password" name="password" required>
+            <input type="password" id="login-password" name="password">
+            <small class="gabim" id="gabim-password"></small>
 
             <div class="login-options">
                 <div>
@@ -49,6 +51,7 @@
             </div>
 
             <button type="submit">Log in</button>
+            <p id="sukses"></p>
             <p id="sign-up">Nuk keni ende nje llogari? <a href="register.html">Regjistrohu</a></p>
         </fieldset>
     </form>
@@ -74,5 +77,8 @@
             <p>info@dnhotel.com</p>
         </div>
     </footer>
+
+    <script src="../javascript/auth.js"></script>
+
 </body>
 </html>
