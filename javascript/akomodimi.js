@@ -36,3 +36,5 @@ if (kartat.length > 0 && butonPrev && butonNext) {
     butonPrev.addEventListener("click", function () { prevKarta(); });
     butonNext.addEventListener("click", function () { nextKarta(); });
 }
+
+// PJESA E REZERVIMIT
