@@ -64,6 +64,39 @@ function ndryshoTitullin() {
     titulliMuaji.textContent = muajt[muajiIndex] + " " + vitiAktual;
 }
 
+function ndryshoKalendarin() {
+    const kalendari = document.querySelector(".kalendari-tabela tbody");
+    kalendari.innerHTML = "";
+
+    let ditaEPare = new Date(vitiAktual, muajiIndex, 0).getDay();
+    ditaEPare = (ditaEPare === 0) ? 6 : ditaEPare - 1;
+
+    const diteNeMuaj = new Date(vitiAktual, muajiIndex + 1, 0).getDate();
+
+    let rreshti = document.createElement("tr");
+
+    for (let i = 0; i < ditaEPare; i++) {
+        rreshti.appendChild(document.createElement("td"));
+    }
+
+    for (let i = 1; i <= diteNeMuaj; i++) {
+        const data = document.createElement("td");
+        const btn = document.createElement("button");
+        btn.type = "button";
+        btn.textContent = i;
+        data.appendChild(btn);
+        rreshti.appendChild(data);
+        if (rreshti.children.length === 7) {
+            kalendari.appendChild(rreshti);
+            rreshti = document.createElement("tr");
+        }
+
+        if (rreshti.children.length > 0) {
+            kalendari.appendChild(rreshti);
+        }
+    }
+}
+
 muajiPara.addEventListener("click", function() {
     if (muajiIndex === muajt.length - 1) {
         muajiIndex = 0;
@@ -73,6 +106,7 @@ muajiPara.addEventListener("click", function() {
     }
 
     ndryshoTitullin();
+    ndryshoKalendarin()
 });
 
 muajiPrapa.addEventListener("click", function() {
@@ -84,4 +118,7 @@ muajiPrapa.addEventListener("click", function() {
     }
 
     ndryshoTitullin();
+    ndryshoKalendarin()
 });
+
+ndryshoKalendarin();
