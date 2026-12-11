@@ -38,3 +38,50 @@ if (kartat.length > 0 && butonPrev && butonNext) {
 }
 
 // PJESA E REZERVIMIT
+const muajt = [
+    "Janar", 
+    "Shkurt", 
+    "Mars", 
+    "Prill", 
+    "Maj", 
+    "Qershor", 
+    "Korrik", 
+    "Gusht", 
+    "Shtator",
+    "Tetor", 
+    "Nëntor", 
+    "Dhjetor"
+];
+
+let muajiIndex = 11;
+let vitiAktual = 2026;
+
+const muajiPara = document.querySelector('button[aria-label="Muaji i ardhshëm"]');
+const muajiPrapa = document.querySelector('button[aria-label="Muaji i mëparshëm"]');
+const titulliMuaji = document.querySelector(".muaji-kalendarit h3");
+
+function ndryshoTitullin() {
+    titulliMuaji.textContent = muajt[muajiIndex] + " " + vitiAktual;
+}
+
+muajiPara.addEventListener("click", function() {
+    if (muajiIndex === muajt.length - 1) {
+        muajiIndex = 0;
+        vitiAktual++;
+    } else {
+        muajiIndex++;
+    }
+
+    ndryshoTitullin();
+});
+
+muajiPrapa.addEventListener("click", function() {
+    if (muajiIndex === 0) {
+        muajiIndex = muajt.length - 1;
+        vitiAktual--;
+    } else {
+        muajiIndex--;
+    }
+
+    ndryshoTitullin();
+});
