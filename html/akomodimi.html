@@ -143,52 +143,7 @@
                             <th scope="col">DIE</th>
                         </tr>
                     </thead>
-                    <tbody>
-                        <tr>
-                            <td></td>
-                            <td><button type="button">1</button></td>
-                            <td><button type="button">2</button></td>
-                            <td><button type="button">3</button></td>
-                            <td><button type="button">4</button></td>
-                            <td><button type="button" class="dita-zgjedhur">5</button></td>
-                            <td><button type="button">6</button></td>
-                        </tr>
-                        <tr>
-                            <td><button type="button">7</button></td>
-                            <td><button type="button" class="dita-zene">8</button></td>
-                            <td><button type="button">9</button></td>
-                            <td><button type="button">10</button></td>
-                            <td><button type="button">11</button></td>
-                            <td><button type="button">12</button></td>
-                            <td><button type="button">13</button></td>
-                        </tr>
-                        <tr>
-                            <td><button type="button">14</button></td>
-                            <td><button type="button">15</button></td>
-                            <td><button type="button" class="dita-zene">16</button></td>
-                            <td><button type="button">17</button></td>
-                            <td><button type="button">18</button></td>
-                            <td><button type="button">19</button></td>
-                            <td><button type="button">20</button></td>
-                        </tr>
-                        <tr>
-                            <td><button type="button">21</button></td>
-                            <td><button type="button">22</button></td>
-                            <td><button type="button">23</button></td>
-                            <td><button type="button" class="dita-zene">24</button></td>
-                            <td><button type="button">25</button></td>
-                            <td><button type="button">26</button></td>
-                            <td><button type="button">27</button></td>
-                        </tr>
-                        <tr>
-                            <td><button type="button">28</button></td>
-                            <td><button type="button">29</button></td>
-                            <td><button type="button">30</button></td>
-                            <td><button type="button">31</button></td>
-                            <td><button type="button"></button></td>
-                            <td><button type="button"></button></td>
-                            <td><button type="button"></button></td>
-                        </tr>   
+                    <tbody>  
                     </tbody>
                 </table>
 
@@ -197,6 +152,15 @@
                     <li><span class="pika pika-lire"></span> Të lira</li>
                     <li><span class="pika pika-zene"></span> Të zëna</li>
                 </ul>
+                <fieldset class="oraret-grupi">
+                    <legend>DHOMAT:</legend>
+                    <div class="orari-container">
+                        <label><input type="radio" name="dhoma-type" value="suita"> Suitë</label>
+                        <label><input type="radio" name="dhoma-type" value="dhome-vecante"> Dhomë e veçantë</label>
+                        <label><input type="radio" name="dhoma-type" value="dhome"> Dhomë</label>
+                    </div>
+                </fieldset>
+                <br>
                 <fieldset class="oraret-grupi">
                     <legend>ORARI:</legend>
                     <div class="orari-container">
@@ -213,11 +177,11 @@
                 <label for="numri-telefonit">Numri i telefonit</label>
                 <input type="tel" id="numri-telefonit" name="phone" placeholder="+383 44 123 456" required>
 
-                <label for="data-zgjedhur">Data e zgjedhur</label>
-                <input type="text" id="data-zgjedhur" name="selectedDate" value="05/12/2026" readonly>
+                <label for="check-in">Data për Check-In</label>
+                <input type="text" id="check-in" name="checkIn" value="05/12/2026" readonly>
 
-                <label for="ora-zgjedhur">Ora e zgjedhur</label>
-                <input type="text" id="ora-zgjedhur" name="selectedTime" value="19:30" readonly>
+                <label for="check-out">Data për Check-Out</label>
+                <input type="text" id="check-out" name="checkOut" value="06/12/2026" readonly>
 
                 <label for="numri-personave">Numri i personave</label>
                 <select id="numri-personave" name="guests">
