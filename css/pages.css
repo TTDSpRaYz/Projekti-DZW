@@ -513,8 +513,6 @@
   margin: 0 auto 80px auto;
   padding: 25px;
   background-color: #f6f1ea;
-  border: 1px solid #2f241d;
-  border-radius: 16px;
   display: grid;
   align-items: start;
 }
