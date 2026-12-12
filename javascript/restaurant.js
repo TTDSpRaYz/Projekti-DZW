@@ -178,49 +178,37 @@ document.addEventListener("DOMContentLoaded", function (ngjarja) {
             inputOra.value = this.textContent.trim();
         });
     }
+    //validimi i fushave të formës së rezervimit
 
-    const telefoniValid = (telefoni) => {
-        const telRegex = /^[+0-9\s-]{8,18}$/;
-        return telRegex.test(telefoni.trim());
-    };
+if (forma) {
+        forma.addEventListener("submit", function (e) {
+            e.preventDefault();
 
-    const validoFormularin = (ngjarja) => {
-        ngjarja.preventDefault();
+            const emri = document.getElementById("emri-plote").value.trim();
+            const telefoni = document.getElementById("numri-telefonit").value.trim().replace(/\s+/g, "");
 
-        const emri = document.getElementById("emri-plote");
-        const telefoni = document.getElementById("numri-telefonit");
-        const personat = document.getElementById("numri-personave");
+            document.getElementById("gabim-emri").textContent = "";
+            document.getElementById("gabim-telefoni").textContent = "";
+            document.getElementById("sukses").textContent = "";
 
-        if (emri.value.trim() === "") {
-            alert("Ju lutem shtoni emrin e plotë.");
-            emri.focus();
-            return false;
-        }
+            let kaGabime = false;
 
-        if (telefoni.value.trim() === "") {
-            alert("Ju lutem shtoni numrin e telefonit.");
-            telefoni.focus();
-            return false;
-        }
+            if (!/^[A-Za-zËëÇç ]{3,}$/.test(emri)) {
+                document.getElementById("gabim-emri").textContent = "Emri duhet të ketë të paktën 3 shkronja.";
+                kaGabime = true;
+            }
 
-        if (!telefoniValid(telefoni.value)) {
-            alert("Ju lutem shtoni një numër telefoni të vlefshëm.");
-            telefoni.focus();
-            return false;
-        }
+            if (!/^(\+383|0)4[3-9]\d{6}$/.test(telefoni)) {
+                document.getElementById("gabim-telefoni").textContent =
+                    "Numri i telefonit nuk është i vlefshëm (p.sh. 044123456 ose +38344123456).";
+                kaGabime = true;
+            }
 
-        alert(
-            "Rezervimi u regjistrua!\n" +
-            "Emri: " + emri.value + "\n" +
-            "Data: " + inputData.value + "\n" +
-            "Ora: " + inputOra.value + "\n" +
-            "Personat: " + personat.value
-        );
-
-        return true;
-    };
-
-    forma.addEventListener("submit", validoFormularin);
-
+            if (!kaGabime) {
+                document.getElementById("sukses").textContent = "Rezervimi u krye me sukses!";
+                forma.reset();
+            }
+        });
+    }
     perditesoKalendarin();
 });
