@@ -573,6 +573,97 @@ figcaption {
   text-align: center;
 }
 
+.paketat-spa {
+    max-width: 1120px;
+    margin-top: 60px;
+    margin-bottom: 80px;
+    margin-left: auto;
+    margin-right: auto;
+    padding: 25px;
+    background-color: #f6f1ea;
+    border-radius: 16px;
+}
+
+.paketat-krye {
+    text-align: center;
+    margin-bottom: 36px;
+}
+
+.nen-titull {
+    margin-bottom: 10px;
+    font-size: 12px;
+    font-weight: normal;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    color: #7c5e48;
+}
+
+.titull-paketa {
+    font-size: 38px;
+    font-weight: normal;
+    color: #2b2623;
+}
+
+.rrjeta-paketave {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 24px;
+}
+
+.kartela-spa {
+    flex: 1 1 400px;
+    background-color: #fffdfa;
+    border: 1px solid #2f241d;
+    border-radius: 16px;
+    padding: 24px;
+}
+
+.kartela-kryesore {
+    background-color: #ede5da;
+}
+
+.etiketa-spa {
+    margin-bottom: 10px;
+    font-size: 12px;
+    font-weight: normal;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    color: #7c5e48;
+}
+
+.rreshti-karteles {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 16px;
+}
+
+.emri-paketes {
+    font-size: 24px;
+    font-weight: normal;
+    color: #2b2623;
+}
+
+.cmimi-spa {
+    font-size: 20px;
+    font-weight: bold;
+    color: #2f241d;
+}
+
+.kohezgjatja-spa {
+    margin-top: 12px;
+    margin-bottom: 12px;
+    font-size: 12px;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    color: #7c5e48;
+}
+
+.pershkrimi-spa {
+    font-size: 15px;
+    line-height: 1.6;
+    color: #2b2623;
+}
 
 
 /* AKOMODIMI */
