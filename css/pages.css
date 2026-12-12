@@ -462,6 +462,161 @@
     background-color: #5c493b;
 }
 
+@media (max-width: 900px) {
+    .orari-kutia {
+        padding: 35px 28px;
+    }
+
+    .rreshti-pershkrimit {
+        gap: 32px;
+        margin-bottom: 50px;
+    }
+
+    .foto-katrore {
+        width: 260px;
+        height: 260px;
+    }
+
+    .rezervimi-tavolines {
+        padding: 35px 28px;
+    }
+}
+
+@media (max-width: 768px) {
+    .restaurant-intro {
+        margin: 40px auto 28px auto;
+        padding: 0 16px;
+    }
+
+    .restaurant-intro h2 {
+        font-size: 1.8rem;
+    }
+
+    .orari-kutia {
+        width: 92%;
+        padding: 28px 22px;
+        row-gap: 24px;
+    }
+
+    .orari-blloku {
+        width: 100%;
+    }
+
+    .orari-kohe {
+        font-size: 20px;
+    }
+
+    .foto1 {
+        margin-bottom: 50px;
+    }
+
+    .foto1 img {
+        height: 42vh;
+        max-height: 360px;
+    }
+
+    .restaurant-gallery {
+        margin: 50px auto;
+        padding: 0 16px;
+    }
+
+    .restaurant-gallery h2 {
+        font-size: 26px;
+        margin-bottom: 32px;
+    }
+
+    .rreshti-pershkrimit {
+        flex-direction: column;
+        gap: 20px;
+        margin-bottom: 40px;
+        text-align: center;
+    }
+
+    .rreshti-pershkrimit:nth-of-type(2) {
+        flex-direction: column-reverse;
+    }
+
+    .foto-katrore {
+        width: 100%;
+        max-width: 340px;
+        height: 240px;
+    }
+
+    .teksti-pershkrimit {
+        max-width: 100%;
+    }
+
+    .teksti-pershkrimit h3 {
+        font-size: 22px;
+    }
+
+    .seksioni-menuve {
+        gap: 20px;
+    }
+
+    .seksioni-menuve h2 {
+        font-size: 1.8rem;
+    }
+
+    .karta-menu {
+        flex: 1 1 100%;
+    }
+
+    .karta-menu img {
+        height: 240px;
+    }
+
+    .rezervimi-tavolines {
+        padding: 28px 20px;
+        gap: 22px;
+    }
+
+    .titulli-rezervimit h2 {
+        font-size: 1.8rem;
+    }
+
+    .kalendari-seksioni,
+    .forma-rezervimit {
+        flex: 1 1 100%;
+        padding: 18px;
+    }
+
+    .legjenda-kalendarit {
+        flex-wrap: wrap;
+        gap: 8px;
+    }
+}
+
+@media (max-width: 480px) {
+    .orari-kutia {
+        padding: 22px 16px;
+    }
+
+    .foto1 img {
+        height: 32vh;
+        max-height: 260px;
+    }
+
+    .foto-katrore {
+        height: 200px;
+    }
+
+    .kalendari-tabela th,
+    .kalendari-tabela td {
+        padding: 2px;
+        font-size: 0.78rem;
+    }
+
+    .kalendari-tabela td button {
+        padding: 6px 2px;
+        font-size: 0.82rem;
+    }
+
+    .oraret-grupi button {
+        padding: 6px 10px;
+        font-size: 0.85rem;
+    }
+}
 
 /*Spa Page*/
 
