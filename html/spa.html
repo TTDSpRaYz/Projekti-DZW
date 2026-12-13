@@ -133,6 +133,7 @@
                 Masazh klasik me vajra aromatikë natyralë që largon tensionin e
                 muskujve dhe rikthen energjinë.
             </p>
+            <a href="#rezervimi" class="rezervo-tani">Rezervo tani</a>
         </section>
 
         <section class="kartela-spa">
@@ -145,6 +146,7 @@
                 Përdorim i kombinuar i saunës finlandeze dhe banjës me avull për
                 detoksifikim dhe qetësim të plotë.
             </p>
+            <a href="#rezervimi" class="rezervo-tani">Rezervo tani</a>
         </section>
 
         <section class="kartela-spa kartela-kryesore">
@@ -158,6 +160,7 @@
                 Saunë private, masazh relaksues për dy persona dhe çaj bimor
                 organik në zonën e qetësisë.
             </p>
+            <a href="#rezervimi" class="rezervo-tani">Rezervo tani</a>
         </section>
 
         <section class="kartela-spa">
@@ -170,9 +173,39 @@
                 Pastrim i thellë, hidratim me maska bimore dhe masazh delikat i
                 fytyrës për freski të menjëhershme.
             </p>
+            <a href="#rezervimi" class="rezervo-tani">Rezervo tani</a>
         </section>
     </article>
 </section>
+
+<form action="#" method="post" class="forma-rezervimit">
+                <label for="emri-plote">Emri i plotë</label>
+                <input type="text" id="emri-plote" name="fullName" placeholder="Filan Fisteku">
+                <small class="gabim" id="gabim-emri"></small>
+
+                <label for="numri-telefonit">Numri i telefonit</label>
+                <input type="tel" id="numri-telefonit" name="phone" placeholder="+383 44 123 456">
+                <small class="gabim" id="gabim-telefoni"></small>
+
+                <label for="data-zgjedhur">Data e zgjedhur</label>
+                <input type="text" id="data-zgjedhur" name="selectedDate" placeholder="05/12/2026">
+                <small class="gabim" id="gabim-data"></small>
+
+                <label for="ora-zgjedhur">Ora e zgjedhur</label>
+                <input type="text" id="ora-zgjedhur" name="selectedTime" placeholder="19:30">
+                <small class="gabim" id="gabim-ora"></small>
+
+                <label for="trajtimi-zgjedhur">Trajtimi i zgjedhur</label>
+                <select id="trajtimi-zgjedhur" name="treatment">
+                    <option value="1">Masazh Relaksues i Plotë (60 min - 45 €) </option>
+                    <option value="2">Seancë Saune & Avull (40 min - 20 €)</option>
+                    <option value="3">Paketa "Relax për Çifte" (90 min - 85 €)</option>
+                    <option value="4">Trajtim Fytyre Rigjenerues (45 min - 35 €)</option>
+                </select>
+
+                <button type="submit">Rezervo Trajtimin</button>
+                <p id="sukses"></p>
+            </form>
     </main>
 
     <!-- Footer -->

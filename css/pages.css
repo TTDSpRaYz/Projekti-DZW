@@ -781,6 +781,8 @@ figcaption {
 
 .kartela-spa {
     flex: 1 1 400px;
+    display: flex;
+    flex-direction: column;
     background-color: #fffdfa;
     border: 1px solid #2f241d;
     border-radius: 16px;
@@ -833,6 +835,27 @@ figcaption {
     line-height: 1.6;
     color: #2b2623;
 }
+
+.rezervo-tani {
+    display: inline-flex;
+    margin-top: auto;
+    align-self: flex-end;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 12px;
+    background-color: #313131;
+    color: #fdfaf6;
+    border: 1px solid #313131;
+    border-radius: 6px;
+    font-size: 1.05rem;
+    cursor: pointer;
+}
+
+.rezervo-tani:hover {
+    background-color: transparent;
+    color: #313131;
+}
+
 
 
 /* AKOMODIMI */
