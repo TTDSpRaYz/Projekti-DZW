@@ -186,3 +186,51 @@ button[type=submit]:hover {
     text-align: center;
     margin-top: 12px;
 }
+
+@media (max-width: 768px) {
+  .login-bg {
+    padding: 40px 14px;
+    min-height: auto;
+  }
+
+  .login-form {
+    width: 96%;
+    max-width: 460px;
+  }
+
+  #login-email,
+  #login-password {
+    padding: 9px 11px;
+    margin-bottom: 14px;
+    font-size: 0.95rem;
+  }
+}
+
+@media (max-width: 600px) {
+  .login-bg {
+    padding: 28px 12px;
+    align-items: flex-start;
+  }
+
+  .login-form {
+    width: 100%;
+    max-width: none;
+  }
+
+  #login-email,
+  #login-password {
+    padding: 9px 10px;
+    margin-bottom: 12px;
+    font-size: 0.92rem;
+  }
+
+  .gabim {
+    font-size: 0.8rem;
+    margin-bottom: 10px;
+  }
+
+  #sign-up,
+  #sukses {
+    font-size: 0.88rem;
+  }
+}

@@ -1001,6 +1001,77 @@ figcaption {
   text-align: center;
 }
 
+@media (max-width: 900px) {
+  .spa-banner-img {
+    height: 320px;
+  }
+
+  .rreshti-pare,
+  .rreshti-dyte {
+    grid-template-columns: 1fr;
+    width: 100%;
+    padding: 20px 16px;
+    margin-bottom: 48px;
+  }
+
+  .foto-pishina img,
+  .foto-sauna img,
+  .foto-trajtime img {
+    height: 280px;
+  }
+
+  .paketat-spa {
+    margin: 40px 16px 60px;
+    padding: 20px 16px;
+  }
+
+  .titull-paketa {
+    font-size: 2rem;
+  }
+}
+
+@media (max-width: 600px) {
+  .spa-intro {
+    margin: 36px auto 28px;
+    padding: 0 16px;
+  }
+
+  .spa-banner-img {
+    height: 220px;
+    border-radius: 12px;
+  }
+
+  .rreshti-karteles {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 6px;
+  }
+
+  .emri-paketes {
+    font-size: 1.25rem;
+  }
+
+  .cmimi-spa {
+    font-size: 1.1rem;
+  }
+
+  .rezervo-tani {
+    width: 100%;
+    justify-content: center;
+    margin-top: 16px;
+  }
+
+  .faq-spa > h2 {
+    font-size: 1.45rem;
+  }
+
+  .forma-rezervimit.spa {
+    padding: 20px 16px;
+    margin: 20px 12px;
+    width: auto;
+  }
+}
+
 /* AKOMODIMI */
 
 .heading {
