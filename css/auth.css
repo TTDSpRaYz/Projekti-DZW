@@ -162,24 +162,6 @@ button[type=submit]:hover {
     border-width: 1.5px;
 }
 
-.login-options {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    gap: 12px;
-    margin-bottom: 24px;
-    font-size: 0.95rem;
-}
-
-.forgot-link {
-    color: #313131;
-    text-decoration: underline;
-    font-weight: 500;
-}
-
-.forgot-link:hover {
-    opacity: 0.75;
-}
 
 #sign-up {
     text-align: center;
