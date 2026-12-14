@@ -31,24 +31,29 @@
 
     <!-- Formulari per regjistrim te llogarise dhe prapavija -->
     <main class="register-bg">
-        <form class="register-form" action="#" method="post">
+        <form id="register-forma" class="register-form" action="#" method="post" novalidate>
             <fieldset>
                 <legend>Krijo një llogari dhe bëhu pjesë e familjes sonë!</legend>
                 
                 <label for="name" class="text-label">Shkruani emrin tuaj të plotë:</label> 
-                <input type="text" id="name" placeholder="Filan Fisteku" name="emri" required> 
+                <input type="text" id="name" placeholder="Filan Fisteku" name="emri">
+                <small class="gabim" id="gabim-name"></small>
 
                 <label for="email" class="text-label">Shkruani e-mail-in tuaj:</label> 
-                <input type="email" id="email" placeholder="filani@123.com" name="email" required> 
+                <input type="email" id="email" placeholder="filani@123.com" name="email">
+                <small class="gabim" id="gabim-reg-email"></small>
 
                 <label for="password" class="text-label">Shkruani password-in tuaj:</label> 
-                <input type="password" id="password" name="password" required> 
+                <input type="password" id="password" name="password">
+                <small class="gabim" id="gabim-reg-password"></small>
 
                 <label for="confirmPassword" class="text-label">Konfirmoni password-in tuaj:</label> 
-                <input type="password" id="confirmPassword" name="confirmPassword" required> 
+                <input type="password" id="confirmPassword" name="confirmPassword">
+                <small class="gabim" id="gabim-confirm"></small>
 
                 <label for="phone" class="text-label">Shkruani numrin e telefonit tuaj:</label> 
-                <input type="tel" id="phone" placeholder="+383 44 123 456" name="tel" required> 
+                <input type="tel" id="phone" placeholder="+383 44 123 456" name="tel">
+                <small class="gabim" id="gabim-phone"></small>
 
                 <p id="lloji-vizites">Lloji i vizitave:</p>
                 <div class="container">
@@ -63,7 +68,8 @@
                 </div>
 
                 <button type="submit">Regjistrohu</button>
-                <p id="log-in">Veçse keni një llogari? <a href="login.html">Log in</a> </p>
+                <p id="sukses"></p>
+                <p id="log-in">Veçse keni një llogari? <a href="login.html">Log in</a></p>
             </fieldset>
         </form>
     </main>
@@ -88,5 +94,7 @@
             <p>info@dnhotel.com</p>
         </div>
     </footer>
+
+    <script src="../javascript/auth.js"></script>
 </body>
 </html>
